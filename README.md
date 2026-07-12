@@ -19,12 +19,13 @@ This repository packages opinionated agent instructions, supporting docs, and lo
 | `AGENTS.md` | Just says `@CLAUDE.md`. |
 | `.claude/settings.json` | Claude Code permission policy for common tools, with explicit denies for risky operations. |
 | `.codex/settings.json` | Codex settings copy matching the Claude permission policy. |
-| `docs/PROJECT_PLAN.txt` | (placeholder shell) Project summary, scope, milestones, and plan. |
-| `docs/guidance/RELIABILITY_TESTING.md` | (placeholder shell) Test commands and conventions for the target project. |
-| `docs/guidance/SUBAGENT_ORCHESTRATOR.md` | Sub-agent orchestration guidance and handoff patterns. |
-| `docs/raw/` | (placeholder shell)Frozen source documents for the wiki. |
-| `docs/wiki/INDEX.md` | (placeholder shell) Master index for processed project knowledge. |
-| `docs/wiki/INGEST_LOG.md` | (placeholder shell) Append-only ingest log for source-to-wiki updates. |
+| `.claude/skills/` | Skills library — on-demand playbooks Claude Code auto-discovers. Ships with `subagent-orchestrator` (multi-agent strategies), `skill-creator` (build/test new skills), and `template-skill` (copy to start a skill). |
+| `docs/PROJECT_PLAN.md` | (placeholder shell) Project summary, scope, milestones, and plan. |
+| `docs/raw/` | (placeholder shell) Frozen source documents for the wiki. |
+| `docs/wiki/INDEX.md` | Master index for processed project knowledge. |
+| `docs/wiki/INGEST_LOG.md` | Append-only ingest log for source-to-wiki updates. |
+| `docs/wiki/The-Complete-Guide-to-Building-Skill-for-Claude.md` | Anthropic's skill-authoring guide (reference for the skills library). |
+| `docs/wiki/schema_maps/` | Fill-in template for documenting data tables. |
 | `LICENSE` | MIT license. |
 
 ## How to Use
@@ -38,7 +39,7 @@ gh repo fork git@github.com:john-telfeyan/karpathyan-agentic-templates.git --clo
 2. Initial prompt:
 
 > Help me begin a new project <project name>: The goal of the project is _.
-> - Begin by asking me questions to fill out the rest of the `## Project Summary` subsections in `docs/PROJECT_PLAN.txt`.
+> - Begin by asking me questions to fill out the rest of the `## Project Summary` subsections in `docs/PROJECT_PLAN.md`.
 > - Then you recommend the project plan by breaking the work into milestones.
 > - Then identify which documents and data we need to collect in `docs/raw/` so you can update the wiki.
 > - Update the wiki, `CLAUDE.md`, and fill in all the `<placeholders>` in documentation.
@@ -153,7 +154,7 @@ Finally, update the project plan write a 1 page session hand off summarizing the
 
    **What it is:** A browse-and-install catalogue for Claude Code agents, commands, settings, hooks, MCPs, and templates.
    **Why it matters:** It is useful when you want installable components instead of hand-copying Markdown files.
-   **Best use:** Browse for examples, then distill the parts worth keeping into `docs/guidance/` or `.claude/`.
+   **Best use:** Browse for examples, then distill the parts worth keeping into `.claude/skills/` or `.claude/`.
 
 5. [Contains Studio Agents](https://github.com/contains-studio/agents)
 

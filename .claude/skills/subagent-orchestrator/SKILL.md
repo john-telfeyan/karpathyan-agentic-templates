@@ -1,4 +1,9 @@
-# PLANNING.md — Agent Strategies
+---
+name: subagent-orchestrator
+description: Pick and run the right multi-agent strategy (Quick, Team, Divide & Conquer, Critic, Reflect, Pipeline, Swarm, Round Table). Use whenever decomposing any non-trivial task — spawning sub-agents, parallelizing work across files, research with multiple perspectives, generator/critic verification loops, or planning multi-phase work. Consult BEFORE spawning the first agent, even if the user doesn't say "sub-agent."
+---
+
+# Sub-Agent Orchestration Strategies
 
 > **Orchestrators or Team leads:** read this before decomposing any non-trivial task. Choose the strategy that matches the work, then follow its rules.
 
