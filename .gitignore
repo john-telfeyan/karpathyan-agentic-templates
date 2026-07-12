@@ -1,0 +1,15 @@
+# Secrets — never commit; ship a .env.example instead (Operating Rule #5)
+.env
+.env.*
+!.env.example
+
+# Personal Claude Code overrides
+.claude/settings.local.json
+
+# Agent scratch space (subagent-orchestrator skill)
+temp_research/
+temp_working_plan.md
+
+# OS noise
+.DS_Store
+Thumbs.db
